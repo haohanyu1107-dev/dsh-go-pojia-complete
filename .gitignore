@@ -15,6 +15,7 @@ pnpm-lock.yaml
 .env.*
 *.key
 *.pem
+!skills/library/ios-dev/scripts/AppleRoot.pem
 *.p12
 
 # build output
