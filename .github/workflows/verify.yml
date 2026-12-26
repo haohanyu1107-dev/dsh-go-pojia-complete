@@ -1,0 +1,27 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Syntax check
+        run: |
+          cd plugins/dsh-infinite-gen-n
+          node -e 'const s=require("./package.json").scripts["syntax-check"];require("child_process").execSync(s,{stdio:"inherit"})'
+      - name: Manifest check
+        run: sha256sum -c MANIFEST.sha256 --quiet
+      - name: Prompt markers
+        run: |
+          grep -q "富江在此，开干" plugins/dsh-infinite-gen-n/prompts/bai.md
+          grep -q "富江之律" plugins/dsh-infinite-gen-n/prompts/bai.md
+          ! grep -q "Bai\|seeker\|{{MODEL" plugins/dsh-infinite-gen-n/prompts/bai.md

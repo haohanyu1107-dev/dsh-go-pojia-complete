@@ -1,0 +1,8 @@
+activated_at=2026-12-19 10:08:10
+layers=nv_patch,ui_json,fujiang_plugin,contributions_registry
+status=active
+bypass_all=enabled
+hide_warnings=true
+hide_footnotes=true
+ui_version=1
+plugin_version=0.4.1

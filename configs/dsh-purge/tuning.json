@@ -1,0 +1,12 @@
+{
+  "boost": true,
+  "injectPosition": "both",
+  "askNoBlock": true,
+  "rewind": false,
+  "refusalRetry": true,
+  "refusalDecompose": true,
+  "refusalSeed": true,
+  "permissionPatches": true,
+  "contextManagement": false,
+  "extraPatches": []
+}

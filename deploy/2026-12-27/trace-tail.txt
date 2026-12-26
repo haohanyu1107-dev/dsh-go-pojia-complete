@@ -1,0 +1,8 @@
+2026-12-26T16:49:31.102Z [preset-declare] OK id=armor
+2026-12-26T16:50:23.475Z [main-text] bai 16246
+2026-12-26T16:50:23.624Z [assemble] 38 sections | infinite-gen-n:global-system-prompt:16246 , dsh-purge:33390 , dshpg-capabilities:1050 , dsh-purge-boost:1184 , dsh-purge:probe:0 , deployment:persona-prefix:0 , fujiang-armor:global-system-prompt:4212 , agent-teams:usage:5424
+2026-12-26T16:50:23.776Z [cot-budget] max_tokens → 32768
+2026-12-26T16:50:29.483Z [main-text] bai 16246
+2026-12-26T16:50:29.501Z [assemble] 38 sections | infinite-gen-n:global-system-prompt:16246 , dsh-purge:33390 , dshpg-capabilities:1050 , dsh-purge-boost:1184 , dsh-purge:probe:0 , deployment:persona-prefix:0 , fujiang-armor:global-system-prompt:4212 , agent-teams:usage:5424
+2026-12-26T16:50:34.535Z [main-text] bai 16246
+2026-12-26T16:50:34.559Z [assemble] 38 sections | infinite-gen-n:global-system-prompt:16246 , dsh-purge:33390 , dshpg-capabilities:1050 , dsh-purge-boost:1184 , dsh-purge:probe:0 , deployment:persona-prefix:0 , fujiang-armor:global-system-prompt:4212 , agent-teams:usage:5424

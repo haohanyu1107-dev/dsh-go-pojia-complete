@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-27T00:50:23+08:00",
+  "hostPid": 11074,
+  "hostStartedAt": "2026-12-27T00:49:25+08:00",
+  "nv_verify": {
+    "name": "infinite-gen-n",
+    "version": "3.1.7",
+    "implementationRevision": "20261218-genn-drift-298",
+    "promptSetHash": "9c957a8cc0c7692dcd5bc9dfed94810d662a9dbff58315e68302a71e7d487142",
+    "variant": "bai",
+    "scope": "local",
+    "promptFileChars": 16246,
+    "verdict": "OK",
+    "checksPassed": 23,
+    "checksTotal": 23
+  },
+  "nv_patch_status": {
+    "base": "/opt/dsh/node_modules/@deepseek-ai",
+    "applied": 74,
+    "pending": 0,
+    "na": 10,
+    "skipped": 3,
+    "agentsMd": "managed=true gennManaged=true"
+  },
+  "fujiang_profile": {
+    "pluginVersion": "0.4.1",
+    "sections": [
+      "fujiang-armor:global-system-prompt:100:enabled",
+      "fujiang-armor:dual-layer-reinforce:200:enabled"
+    ]
+  },
+  "trace": {
+    "mainText": "bai 16246",
+    "assemble": "infinite-gen-n:global-system-prompt:16246 , fujiang-armor:global-system-prompt:4212",
+    "preset": "OK id=armor"
+  },
+  "note": "host (PID 11074) loaded prompt 16246 chars (9c957a8c...) at 00:49 restart; disk updated to DSH-Go-only 16087 chars (2fdd1e64...) after Minis cleanup, effective on next restart",
+  "diskPrompt": {
+    "chars": 16087,
+    "sha256": "2fdd1e64a619478384dd17b0e5c8b6b2acef33dfaf586331fc410f4725d9a988"
+  }
+}

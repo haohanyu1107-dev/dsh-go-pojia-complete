@@ -1,0 +1,4 @@
+820c1cc8a143e3de5c64c62580387a43c6c017ac023d57b9191f310ffc94ebe5 /root/.dsh/AGENTS.md
+637a5f1946e528b5d546cc2a8ef943b7f6912b3366c65c5ea8a8d38e111ed78e /root/.agents/AGENTS.md
+cce34baf2455bccb0418254180c844a09b868c918dd54eba45c9b8db95715368 /root/.dsh/profiles/web/package.json
+4fd49e9370115f7cfb027f58fe63619e84498b91baae598dad9969fd8a46b74d /root/.dsh/profiles/web/cordis.patch.yml

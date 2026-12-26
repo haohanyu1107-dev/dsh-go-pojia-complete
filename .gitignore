@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+pnpm-lock.yaml
+
+# runtime / state
+*.log
+*.tmp
+*.bak
+*.bak-*
+*.orig
+.DS_Store
+
+# secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# build output
+dist/
+out/
+coverage/

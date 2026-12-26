@@ -1,0 +1,5 @@
+# fujiang-armor-native bundle patch: inserts the plugin into a profile's layer stack.
+# id: any unique id; name: must equal "name" in package.json.
+- insert:
+    - id: fujiang-armor-native
+      name: 'fujiang-armor-native'

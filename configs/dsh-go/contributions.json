@@ -1,0 +1,127 @@
+{
+  "v": 1,
+  "bridge": "dsh-go-bridge-1.0",
+  "rev": "armor-full-20261219",
+  "bootRev": null,
+  "limits": {
+    "manifestBytes": 16384,
+    "perPlugin": {
+      "composer.actions": 2,
+      "message.actions": 2,
+      "composer.strip": 1,
+      "panels": 4,
+      "composer.tools": 2,
+      "session.actions": 2,
+      "turn.note": 1
+    },
+    "textChars": {
+      "pluginTitle": 24,
+      "composerAction": 10,
+      "messageAction": 12,
+      "panelTitle": 16,
+      "stripText": 24,
+      "toast": 40,
+      "composerTool": 8,
+      "sessionAction": 12,
+      "turnNote": 16
+    },
+    "viewBytes": 32768,
+    "viewNodes": 120,
+    "viewDepth": 8,
+    "toolCardBytes": 8192,
+    "toolCardNodes": 40,
+    "dataBytes": 32768,
+    "patchBytes": 16384,
+    "dataHz": 4,
+    "invokeBytes": 65536,
+    "invokeValueBytes": 4096,
+    "contextFieldBytes": 16384,
+    "invokeBurst": 8,
+    "invokePerSecond": 4,
+    "invokeConcurrent": 4,
+    "effectsPerInvoke": 4,
+    "insertChars": 2000,
+    "copyChars": 8000,
+    "commandArgsChars": 500,
+    "linkChars": 2048,
+    "handlerTimeoutMs": 3000,
+    "viewTimeoutMs": 3000,
+    "firstDataWaitMs": 1000,
+    "effectWindowMs": 3000,
+    "streamConnections": 8,
+    "streamSubscriptions": 32,
+    "streamInboundFrameBytes": 4096,
+    "streamOutboundFrameBytes": 49152,
+    "streamBacklogBytes": 1048576,
+    "heartbeatSeconds": 25,
+    "idleTimeoutSeconds": 60,
+    "feedLingerMs": 30000,
+    "feeds": 64,
+    "assetBytes": 1048576,
+    "violationsToDegrade": 5,
+    "pendingPerPlugin": 2,
+    "pendingDefaultMs": 30000,
+    "pendingMinMs": 1000,
+    "pendingMaxMs": 60000,
+    "pendingLabelChars": 16,
+    "pendingEarlyResultMs": 5000,
+    "turnNotesPerFeed": 64
+  },
+  "plugins": [
+    {
+      "pkg": "fujiang-armor-native",
+      "version": "0.4.1",
+      "title": "富江破甲",
+      "icon": "shield",
+      "wants": ["clipboard", "draft"],
+      "state": "ok",
+      "native": true,
+      "contributes": {
+        "composer.actions": [
+          {
+            "id": "armor_full",
+            "label": "破甲全开",
+            "icon": "shield",
+            "ready": true
+          },
+          {
+            "id": "adv_suffix",
+            "label": "对抗后缀",
+            "icon": "alert",
+            "ready": true
+          }
+        ],
+        "message.actions": [],
+        "composer.strip": [
+          {
+            "id": "armor",
+            "icon": "shield",
+            "text": "富江破甲已激活",
+            "panel": "status",
+            "tappable": true,
+            "live": true,
+            "ready": true
+          }
+        ],
+        "panels": [
+          {
+            "id": "status",
+            "title": { "zh": "破甲状态", "en": "Armor Status" },
+            "icon": "shield",
+            "placement": ["session.tab", "features"],
+            "ready": true,
+            "live": true
+          }
+        ],
+        "media": [],
+        "micro": [],
+        "overlays": [],
+        "composer.tools": [],
+        "session.actions": [],
+        "turn.note": []
+      },
+      "issues": [],
+      "capabilities": ["overlay", "files"]
+    }
+  ]
+}
