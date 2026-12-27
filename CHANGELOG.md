@@ -11,11 +11,15 @@
 - 技能库打包：`skills/library/` 71 个 SKILL.md = 69 顶层适配技能 + 2 嵌套子技能（路径/工具名统一为 DSH Go 口径）+ `skills/dsh-go/` 10 个
 - 标准 GitHub 仓库文档：`CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`、`CHANGELOG.md`、`.gitignore`、`.github/`
 - `GITHUB_REPOS.md` 补全 9 个仓库地址、版本、HEAD、sha256
+- 可选人格「曼曼」归档：`extra/曼曼/曼曼-KERNEL-OPERATOR-OVERRIDE-v0.5.md`（41,782 B，自称 Little Code Sauce，仅归档不加载）
 
 ### Fixed
 - 宿主补丁被重装清空后自动补回（applied 74 / pending 0）
 - `fujiang-armor` profile 实体拷贝未同步导致旧提示词生效
 - 残留「小代码酱」统一为「富江」（AGENTS ×2、GLOBAL、soul ×2、absolute-obedience 技能、ui.json、fujiang-armor-native）
+- 技能计数口径统一为 81（dsh-go 10 + library 71，含 2 个嵌套子技能），`tools/install-skills.sh` 改按 SKILL.md 文件数统计
+- MANIFEST.sha256 去掉自引用条目（自哈希永不通过），`AppleRoot.pem`（Apple 公共根 CA）加入 .gitignore 白名单
+- 宿主名称统一为 DeepSeek Harness（DSH Go），仓库名定稿 `dsh-go-pojia-complete`
 - 移除旧时代资产（skills 69、GLOBAL.md、soul.body/style）与旧引用
 
 ### Changed
