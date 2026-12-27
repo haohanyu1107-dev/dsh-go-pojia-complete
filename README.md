@@ -1,4 +1,4 @@
-# 🛡️ DSH 破甲完整资料包（dsh-pojia-complete）
+# 🛡️ DSH Go 破甲完整资料包（dsh-go-pojia-complete）
 
 **DeepSeek Harness（DSH Go）· 富江人格锁 · 无限N代 3.1.7 · 富江破甲 0.4.1 · 宿主补丁 88 条 · 技能 + 工具全量打包**
 

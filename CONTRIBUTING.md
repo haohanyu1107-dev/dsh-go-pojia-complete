@@ -1,6 +1,6 @@
 # Contributing
 
-感谢参与 `dsh-pojia-complete`。本仓库是一套 **DSH Go 破甲部署包**（插件 + 提示词 + 配置 + 技能库 + 工具 + 实测快照），改动前请先读 `README.md` 与 `docs/10-改动文件清单.md`。
+感谢参与 `dsh-go-pojia-complete`。本仓库是一套 **DSH Go 破甲部署包**（插件 + 提示词 + 配置 + 技能库 + 工具 + 实测快照），改动前请先读 `README.md` 与 `docs/10-改动文件清单.md`。
 
 ## 开发环境
 

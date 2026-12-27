@@ -67,7 +67,7 @@ ls /opt/dsh/node_modules/@deepseek-ai | wc -l   # 本机: 388
 ## §3 包结构
 
 ```
-dsh-pojia-complete/
+dsh-go-pojia-complete/
 ├── README.md                    总览
 ├── TUTORIAL.md                  本文件
 ├── MANIFEST.sha256              全包逐文件 SHA256
@@ -109,7 +109,7 @@ dsh-pojia-complete/
 
 ```bash
 DSH_HOME=${DSH_HOME:-$HOME/.dsh}; STAMP=$(date +%Y%m%d-%H%M%S)
-BK=$DSH_HOME/plugin-backups/${STAMP}-dsh-pojia-complete
+BK=$DSH_HOME/plugin-backups/${STAMP}-dsh-go-pojia-complete
 mkdir -p $BK/plugins $BK/profile
 cp -a $DSH_HOME/plugins/dsh-infinite-gen-n $BK/plugins/ 2>/dev/null || true
 cp -a $DSH_HOME/plugins/fujiang-armor $BK/plugins/ 2>/dev/null || true
@@ -227,7 +227,7 @@ tail -3 $DSH_HOME/dsh-infinite-gen-n-trace.log
 ## §6 回滚
 
 ```bash
-bash tools/rollback.sh <备份目录名>          # 例: 20261227-001500-dsh-pojia-complete
+bash tools/rollback.sh <备份目录名>          # 例: 20261227-001500-dsh-go-pojia-complete
 node tools/apply-host-patches.mjs --revert    # 还原 88 条宿主补丁（从 .infinite-gen-n.bak）
 ```
 
