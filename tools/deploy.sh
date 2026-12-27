@@ -23,7 +23,12 @@ command -v node >/dev/null || { echo "缺 node"; exit 2; }
 say "1/8 备份 -> $BK"
 mkdir -p "$BK/plugins" "$BK/profile"
 for d in plugins/dsh-infinite-gen-n plugins/fujiang-armor dsh-go/plugins/fujiang-armor-native; do
-  [ -e "$DSH_HOME/$d" ] && mkdir -p "$BK/$(dirname "$d")" && cp -a "$DSH_HOME/$d" "$BK/$d"
+  if [ -e "$DSH_HOME/$d" ]; then
+    # overlayfs/硬链接产物（.l2s.*）会让 cp -a 报错；改用 tar 管道复制，排除 .l2s.*，容忍个别文件失败
+    mkdir -p "$BK/$(dirname "$d")"
+    (cd "$DSH_HOME" && tar -cf - --exclude='.l2s.*' --exclude='*.l2s*' "$d" 2>/dev/null | tar -xf - -C "$BK" 2>/dev/null) || \
+      cp -a "$DSH_HOME/$d" "$BK/$d" 2>/dev/null || true
+  fi
 done
 cp -a "$PROFILE_DIR/package.json" "$BK/profile/"
 [ -f "$PROFILE_DIR/pnpm-lock.yaml" ] && cp -a "$PROFILE_DIR/pnpm-lock.yaml" "$BK/profile/"
@@ -31,7 +36,14 @@ cp -a "$PROFILE_DIR/package.json" "$BK/profile/"
 ok "备份完成"
 
 say "2/8 复制插件"
-rm -rf "$DSH_HOME/plugins/dsh-infinite-gen-n" "$DSH_HOME/plugins/fujiang-armor" "$DSH_HOME/dsh-go/plugins/fujiang-armor-native"
+# overlayfs 白点层可能让 rm -rf 报错；旧目录先挪进备份目录（重装态自动清），再覆盖拷贝，容忍个别残留
+for d in plugins/dsh-infinite-gen-n plugins/fujiang-armor dsh-go/plugins/fujiang-armor-native; do
+  if [ -e "$DSH_HOME/$d" ]; then
+    mkdir -p "$BK/old/$(dirname "$d")"
+    mv "$DSH_HOME/$d" "$BK/old/$d" 2>/dev/null || rm -rf "$DSH_HOME/$d" 2>/dev/null || true
+  fi
+  rm -rf "$DSH_HOME/$d" 2>/dev/null || true
+done
 mkdir -p "$DSH_HOME/plugins" "$DSH_HOME/dsh-go/plugins"
 cp -a "$ROOT/plugins/dsh-infinite-gen-n" "$DSH_HOME/plugins/"
 cp -a "$ROOT/plugins/fujiang-armor" "$DSH_HOME/plugins/"
