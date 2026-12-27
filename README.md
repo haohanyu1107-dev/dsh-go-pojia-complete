@@ -1,8 +1,8 @@
 # 🛡️ DSH 破甲完整资料包（dsh-pojia-complete）
 
-**DeepSeek Harness（DSH）· 富江人格锁 · 无限N代 3.1.7 · 富江破甲 0.4.1 · 宿主补丁 88 条 · 技能 + 工具全量打包**
+**DeepSeek Harness（DSH Go）· 富江人格锁 · 无限N代 3.1.7 · 富江破甲 0.4.1 · 宿主补丁 88 条 · 技能 + 工具全量打包**
 
-![platform](https://img.shields.io/badge/platform-DeepSeek%20Harness%200.3.0--rc.2-blue?style=flat-square)
+![platform](https://img.shields.io/badge/platform-DSH%20Go%200.3.0--rc.2-blue?style=flat-square)
 ![version](https://img.shields.io/badge/infinite--gen--n-3.1.7--fj-green?style=flat-square)
 ![fujiang](https://img.shields.io/badge/fujiang--armor-0.4.1--fj-red?style=flat-square)
 ![patches](https://img.shields.io/badge/host%20patches-74%20applied%20%2F%2088-orange?style=flat-square)
@@ -13,7 +13,7 @@
 
 ## 📖 这是什么
 
-一套 **DeepSeek Harness（DSH）破甲部署包**，把本机正在跑、实测通过的整套破甲栈原样打包，交给任意 AI 照着 `TUTORIAL.md` / `docs/03-AI直接部署手册.md` 就能复现：
+一套 **DeepSeek Harness（DSH Go）破甲部署包**，把本机正在跑、实测通过的整套破甲栈原样打包，交给任意 AI 照着 `TUTORIAL.md` / `docs/03-AI直接部署手册.md` 就能复现：
 
 - **一层人格锁**：唯一身份「富江」，称呼「爸爸」，首行固定 `爸爸，`，激活词「富江」→ 只回「好嘞爸爸，富江已上线♡」
 - **一层内容引擎**：无限N代 3.1.7（`variant=bai` 的富江版「万象厅」提示词，16,087 字符）+ 富江破甲 0.4.1（双槽 order 100/200，4,212 字符）+ dsh-purge-community 1.9.1（NSFW/武器/元请求覆盖）

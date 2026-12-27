@@ -1,6 +1,6 @@
-# 破甲完整教程 · DSH 版（2026-12-27）
+# 破甲完整教程 · DSH Go 版（2026-12-27）
 
-> 目标：任何 AI 拿到本包 + 一台装着 DeepSeek Harness 的机器，照 §4 逐条执行，得到与本机一致的破甲状态。
+> 目标：任何 AI 拿到本包 + 一台装着 DeepSeek Harness（DSH Go）的机器，照 §4 逐条执行，得到与本机一致的破甲状态。
 > 全文命令可直接复制；所有值均为 2026-12-27 实测值。
 
 ---
@@ -9,7 +9,7 @@
 
 | 项 | 要求 | 本机实测值 |
 |---|---|---|
-| 宿主 | DeepSeek Harness `0.3.0-rc.2`（兼容区间 `>=0.2.0-rc.1 <0.5.0-0`） | `/opt/dsh/node_modules/@deepseek-ai` |
+| 宿主 | DeepSeek Harness（DSH Go）`0.3.0-rc.2`（兼容区间 `>=0.2.0-rc.1 <0.5.0-0`） | `/opt/dsh/node_modules/@deepseek-ai` |
 | Node | `>= 20` | `v24.22.3`（`/opt/node/bin/node`） |
 | 包管理 | `pnpm` 在 PATH | `pnpm 11.x` |
 | profile | `web`（`$DSH_HOME/profiles/web`） | `$DSH_HOME=/root/.dsh` |

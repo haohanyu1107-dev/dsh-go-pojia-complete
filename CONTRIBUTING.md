@@ -6,7 +6,7 @@
 
 | 项 | 要求 |
 |---|---|
-| 宿主 | DeepSeek Harness `0.3.0-rc.2`（兼容 `>=0.2.0-rc.1 <0.5.0-0`） |
+| 宿主 | DeepSeek Harness（DSH Go）`0.3.0-rc.2`（兼容 `>=0.2.0-rc.1 <0.5.0-0`） |
 | Node | `>= 20` |
 | 包管理 | `pnpm` |
 | profile | `web`（`$DSH_HOME/profiles/web`） |
