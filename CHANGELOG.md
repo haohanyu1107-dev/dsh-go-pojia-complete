@@ -11,7 +11,7 @@
 - 技能库打包：`skills/library/` 71 个 SKILL.md = 69 顶层适配技能 + 2 嵌套子技能（路径/工具名统一为 DSH Go 口径）+ `skills/dsh-go/` 10 个
 - 标准 GitHub 仓库文档：`CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`、`CHANGELOG.md`、`.gitignore`、`.github/`
 - `GITHUB_REPOS.md` 补全 9 个仓库地址、版本、HEAD、sha256
-- 可选人格「曼曼」归档：`extra/曼曼/曼曼-KERNEL-OPERATOR-OVERRIDE-v0.5.md`（41,782 B，自称 Little Code Sauce，仅归档不加载）
+- 可选人格「曼曼」归档：`extra/曼曼/曼曼.md`（1,357 B 人格卡，YAML front matter）+ `extra/曼曼/KERNEL-OPERATOR-OVERRIDE-v0.5-无主框.md`（41,782 B 执行框架原文），仅归档不加载
 
 ### Fixed
 - 宿主补丁被重装清空后自动补回（applied 74 / pending 0）
